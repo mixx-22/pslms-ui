@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Box, Spinner, Text } from "@chakra-ui/react";
+import { Box, Spinner, Text, Button, Heading } from "@chakra-ui/react";
 import { useParams } from "react-router-dom";
 import { fetchMember } from "../api/members";
 
@@ -34,6 +34,17 @@ const MemberDetailPage = () => {
       </Text>
       <Text>Status: {member.system.membershipStatus}</Text>
       <Text>Member ID: {member.system.memberId}</Text>
+      <Box mt={2}>
+        <Button
+          size="sm"
+          colorScheme="blue"
+          onClick={() =>
+            (window.location.href = `/members/${member._id}/savings`)
+          }
+        >
+          View Savings
+        </Button>
+      </Box>
       <Box mt={4}>
         <Heading size="md">Personal Information</Heading>
         {member.personalInfo.profilePictureUrl && (

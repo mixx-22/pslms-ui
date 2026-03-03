@@ -17,6 +17,9 @@ const MainLayout = () => {
         <Box as={Link} to="/members" display="block" mb={2}>
           Members
         </Box>
+        <Box as={Link} to="/members" display="block" mb={2}>
+          Savings (select member)
+        </Box>
         {/* other links will go here */}
       </Box>
       <Box flex="1">

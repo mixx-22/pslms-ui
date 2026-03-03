@@ -4,6 +4,7 @@ import MainLayout from "./layouts/MainLayout";
 import MembersListPage from "./pages/MembersListPage";
 import MemberFormPage from "./pages/MemberFormPage";
 import MemberDetailPage from "./pages/MemberDetailPage";
+import SavingsPage from "./pages/SavingsPage";
 
 const Protected = ({ children }) => {
   const token = localStorage.getItem("token");
@@ -26,6 +27,7 @@ function App() {
         <Route path="members" element={<MembersListPage />} />
         <Route path="members/new" element={<MemberFormPage />} />
         <Route path="members/:id" element={<MemberDetailPage />} />
+        <Route path="members/:id/savings" element={<SavingsPage />} />
       </Route>
       <Route path="*" element={<Navigate to="/login" replace />} />
     </Routes>
